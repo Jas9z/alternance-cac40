@@ -160,16 +160,6 @@
     "last_seen": "2026-12-12"
   },
   {
-    "entreprise": "Louis Vuitton",
-    "titre": "Alternance – Assistant.e Retail Learning Design (F/H) – Jan 2027",
-    "localisation": "Paris",
-    "lien": "https://fr.linkedin.com/jobs/view/alternance-%E2%80%93-assistant-e-retail-learning-design-f-h-%E2%80%93-jan-2027-at-louis-vuitton-4494633187",
-    "source": "LinkedIn",
-    "requete": "alternance ingenieur affaires",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12"
-  },
-  {
     "entreprise": "PUBLICIS LUXE",
     "titre": "Alternance – Assistant Opérations - H / F / NB",
     "localisation": "Paris",
@@ -204,6 +194,16 @@
     "titre": "ALTERNANCE - MODELISATION DE LA DISPERSION DE POLLUANT EN CHAMP PROCHE",
     "localisation": "Solaize",
     "lien": "https://fr.linkedin.com/jobs/view/alternance-modelisation-de-la-dispersion-de-polluant-en-champ-proche-at-totalenergies-4024234162",
+    "source": "LinkedIn",
+    "requete": "alternance ingenieur affaires",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "entreprise": "TotalEnergies",
+    "titre": "ALTERNANCE - CHEF DE PROJET IT H/F",
+    "localisation": "Châlette-sur-Loing",
+    "lien": "https://fr.linkedin.com/jobs/view/alternance-chef-de-projet-it-h-f-at-totalenergies-4445322662",
     "source": "LinkedIn",
     "requete": "alternance ingenieur affaires",
     "first_seen": "2026-12-12",
@@ -300,16 +300,6 @@
     "last_seen": "2026-12-12"
   },
   {
-    "entreprise": "BNP Paribas",
-    "titre": "Alternant(e) Campus Manager H/F",
-    "localisation": "Boulogne-Billancourt",
-    "lien": "https://fr.linkedin.com/jobs/view/alternant-e-campus-manager-h-f-at-bnp-paribas-4498421745",
-    "source": "LinkedIn",
-    "requete": "alternance business manager",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12"
-  },
-  {
     "entreprise": "Carrefour",
     "titre": "Chef de projet Boulangerie / Viennoiserie / Pâtisserie - En Alternance (F/H)",
     "localisation": "Massy",
@@ -346,6 +336,16 @@
     "lien": "https://fr.linkedin.com/jobs/view/alternance-%E2%80%93-sellier-maroquinier-h-f-%E2%80%93-session-03-27-at-herm%C3%A8s-4446404591",
     "source": "LinkedIn",
     "requete": "alternance avant vente",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
+  {
+    "entreprise": "BNP Paribas",
+    "titre": "Alternant(e) Campus Manager H/F",
+    "localisation": "Boulogne-Billancourt",
+    "lien": "https://fr.linkedin.com/jobs/view/alternant-e-campus-manager-h-f-at-bnp-paribas-4498421745",
+    "source": "LinkedIn",
+    "requete": "alternance bid manager",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12"
   },
