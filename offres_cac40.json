@@ -153,8 +153,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-16",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -1765,9 +1765,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-22",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-13",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -3020,8 +3020,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-27",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -3911,8 +3911,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -3928,8 +3928,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -3945,8 +3945,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -3979,8 +3979,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-21",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -4693,9 +4693,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-22",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-13",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -5445,9 +5445,9 @@
             "consultant"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-14",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-05",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -5769,8 +5769,25 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Sopra Steria",
+        "titre": "Service Delivery Manager - Aéroline- Toulouse",
+        "localisation": "Colomiers",
+        "lien": "https://fr.linkedin.com/jobs/view/service-delivery-manager-a%C3%A9roline-toulouse-at-sopra-steria-4498809934",
+        "score": 23,
+        "mots_cles_matches": [
+            "delivery manager",
+            "service delivery",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -5857,9 +5874,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-15",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-07",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -6499,9 +6516,9 @@
             "data"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -6518,8 +6535,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -6553,9 +6570,9 @@
             "data"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -6606,9 +6623,9 @@
             "data"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-10-30",
-        "first_seen": "17/11/2026",
-        "last_seen": "17/11/2026",
+        "posted_date": "2026-12-12",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -6729,9 +6746,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -6798,8 +6815,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-30",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -6834,6 +6851,78 @@
         "posted_date": "2026-11-26",
         "first_seen": "02/12/2026",
         "last_seen": "02/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Airbus",
+        "titre": "CyberSecurity Bid Manager (m/f)",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/cybersecurity-bid-manager-m-f-at-airbus-4499513633",
+        "score": 22,
+        "mots_cles_matches": [
+            "bid manager",
+            "it",
+            "cyber",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-12",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Deloitte",
+        "titre": "Consultant Junior AMOA Transformation & Technologie IA/Data F/H",
+        "localisation": "Bordeaux",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-junior-amoa-transformation-technologie-ia-data-f-h-at-deloitte-4500131495",
+        "score": 22,
+        "mots_cles_matches": [
+            "amoa",
+            "consultant",
+            "tech",
+            "data"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Deloitte",
+        "titre": "Consultant Junior AMOA Transformation & Technologie IA/Data F/H",
+        "localisation": "Rennes",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-junior-amoa-transformation-technologie-ia-data-f-h-at-deloitte-4500117874",
+        "score": 22,
+        "mots_cles_matches": [
+            "amoa",
+            "consultant",
+            "tech",
+            "data"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Deloitte",
+        "titre": "Consultant Junior AMOA Transformation & Technologie IA/Data F/H",
+        "localisation": "Nantes",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-junior-amoa-transformation-technologie-ia-data-f-h-at-deloitte-4500131496",
+        "score": 22,
+        "mots_cles_matches": [
+            "amoa",
+            "consultant",
+            "tech",
+            "data"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -6902,8 +6991,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -6980,7 +7069,7 @@
     {
         "entreprise": "EY",
         "titre": "Consultant expérimenté Senior en Transformation Digitale et SI F/H (Lille)",
-        "localisation": "Greater Lille Metropolitan Area",
+        "localisation": "Lille et périphérie",
         "lien": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-senior-en-transformation-digitale-et-si-f-h-lille-at-ey-4411700338",
         "score": 21,
         "mots_cles_matches": [
@@ -6990,9 +7079,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -8256,9 +8345,9 @@
             "management"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -8587,8 +8676,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -8640,9 +8729,27 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-12",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Account Manager Cybersecurity",
+        "localisation": "Aix-en-Provence",
+        "lien": "https://fr.linkedin.com/jobs/view/account-manager-cybersecurity-at-capgemini-4499873659",
+        "score": 21,
+        "mots_cles_matches": [
+            "account manager",
+            "it",
+            "cyber",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -8674,9 +8781,9 @@
             "tech"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-22",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -8692,8 +8799,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -8709,8 +8816,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -8725,9 +8832,9 @@
             "tech"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -9445,8 +9552,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-30",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -10858,9 +10965,9 @@
             "management"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -10958,9 +11065,9 @@
             "data"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -10992,8 +11099,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -11008,8 +11115,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -11024,9 +11131,9 @@
             "cyber"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -11093,6 +11200,54 @@
         "posted_date": "2026-11-30",
         "first_seen": "02/12/2026",
         "last_seen": "02/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Principal Pre-Sales Solutioner Paris",
+        "localisation": "Lyon",
+        "lien": "https://fr.linkedin.com/jobs/view/principal-pre-sales-solutioner-paris-at-capgemini-4495889691",
+        "score": 19,
+        "mots_cles_matches": [
+            "pre-sales",
+            "sales"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-28",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Principal Pre-Sales Solutioner Paris",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/principal-pre-sales-solutioner-paris-at-capgemini-4496003141",
+        "score": 19,
+        "mots_cles_matches": [
+            "pre-sales",
+            "sales"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-28",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Principal Pre-Sales Solutioner Paris",
+        "localisation": "Nantes",
+        "lien": "https://fr.linkedin.com/jobs/view/principal-pre-sales-solutioner-paris-at-capgemini-4496008015",
+        "score": 19,
+        "mots_cles_matches": [
+            "pre-sales",
+            "sales"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-28",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -11388,8 +11543,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -11828,8 +11983,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-29",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -14475,7 +14630,7 @@
     {
         "entreprise": "Wavestone",
         "titre": "Consultant.e en transformation digitale - Banque & Assurance",
-        "localisation": "Paris",
+        "localisation": "Ville de Paris",
         "lien": "https://fr.linkedin.com/jobs/view/consultant-e-en-transformation-digitale-banque-assurance-at-wavestone-4450085599",
         "score": 18,
         "mots_cles_matches": [
@@ -14484,9 +14639,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-02",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -16246,9 +16401,9 @@
             "ingenieur"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -16263,9 +16418,9 @@
             "ingenieur"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -16281,8 +16436,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -16348,9 +16503,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-13",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-05",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -16601,9 +16756,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -16619,8 +16774,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -16720,8 +16875,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -16991,8 +17146,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -17024,9 +17179,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -17058,8 +17213,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -17074,9 +17229,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -17108,9 +17263,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-30",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -17262,8 +17417,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -17278,9 +17433,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-12",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -17296,8 +17451,127 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Consultante/Consultant en transformation digitale",
+        "localisation": "Pau",
+        "lien": "https://fr.linkedin.com/jobs/view/consultante-consultant-en-transformation-digitale-at-capgemini-4500400774",
+        "score": 18,
+        "mots_cles_matches": [
+            "transformation digitale",
+            "consultant",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Accenture France",
+        "titre": "Project Manager Digital – Aéronautique & Défense",
+        "localisation": "Blagnac",
+        "lien": "https://fr.linkedin.com/jobs/view/project-manager-digital-%E2%80%93-a%C3%A9ronautique-d%C3%A9fense-at-accenture-france-4497138756",
+        "score": 18,
+        "mots_cles_matches": [
+            "project manager",
+            "it",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "EY",
+        "titre": "Consultant/consultante débutant(e) en transformation digitale - Lille - F/H FY27",
+        "localisation": "Lille",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-consultante-d%C3%A9butant-e-en-transformation-digitale-lille-f-h-fy27-at-ey-4498424429",
+        "score": 18,
+        "mots_cles_matches": [
+            "transformation digitale",
+            "consultant",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-07",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "PwC France",
+        "titre": "Consultant Junior Transformation Digitale - Services Publics (Gov&PS) - F/H",
+        "localisation": "Neuilly-sur-Seine",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-junior-transformation-digitale-services-publics-gov-ps-f-h-at-pwc-france-4500673818",
+        "score": 18,
+        "mots_cles_matches": [
+            "transformation digitale",
+            "consultant",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Siemens",
+        "titre": "Ingénieur Commercial Travaux Sécurité Incendie -Alsace H/F",
+        "localisation": "Illkirch-Graffenstaden",
+        "lien": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-commercial-travaux-s%C3%A9curit%C3%A9-incendie-alsace-h-f-at-siemens-4498612175",
+        "score": 18,
+        "mots_cles_matches": [
+            "ingenieur commercial",
+            "it",
+            "ingenieur"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-07",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Siemens",
+        "titre": "Ingénieur Commercial Smart Building / Efficacité Energétique h/f",
+        "localisation": "Lognes",
+        "lien": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-commercial-smart-building-efficacit%C3%A9-energ%C3%A9tique-h-f-at-siemens-4501260280",
+        "score": 18,
+        "mots_cles_matches": [
+            "ingenieur commercial",
+            "it",
+            "ingenieur"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Siemens",
+        "titre": "Ingénieur Commercial Smart Building / Efficacité Energétique h/f",
+        "localisation": "Vélizy-Villacoublay",
+        "lien": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-commercial-smart-building-efficacit%C3%A9-energ%C3%A9tique-h-f-at-siemens-4501243937",
+        "score": 18,
+        "mots_cles_matches": [
+            "ingenieur commercial",
+            "it",
+            "ingenieur"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -17410,9 +17684,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -17819,9 +18093,9 @@
             "consultant"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "17/11/2026",
-        "last_seen": "17/11/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -18181,9 +18455,9 @@
             "agile"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -18673,8 +18947,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -18806,9 +19080,9 @@
             "consultant"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-12",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -18857,8 +19131,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -19353,9 +19627,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-21",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-13",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -21940,7 +22214,7 @@
         "is_priority": true
     },
     {
-        "entreprise": "DOCAPOSTE",
+        "entreprise": "Docaposte",
         "titre": "Bid Manager Secteur Public - F/H",
         "localisation": "Ivry-sur-Seine",
         "lien": "https://fr.linkedin.com/jobs/view/bid-manager-secteur-public-f-h-at-docaposte-4354034981",
@@ -21951,8 +22225,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -24852,9 +25126,9 @@
             "management"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-21",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-13",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -24884,9 +25158,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-14",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-06",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -25366,9 +25640,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -25686,9 +25960,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-13",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -25768,8 +26042,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-16",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -25784,8 +26058,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-16",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -25863,9 +26137,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-21",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-12",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -25879,9 +26153,9 @@
             "management"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-19",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -25896,8 +26170,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-27",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -26090,6 +26364,38 @@
         "posted_date": "2026-11-19",
         "first_seen": "02/12/2026",
         "last_seen": "02/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Airbus Defence and Space",
+        "titre": "IT Product Owner OpenStack/OpenShift (H/F)",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/it-product-owner-openstack-openshift-h-f-at-airbus-defence-and-space-4500371045",
+        "score": 16,
+        "mots_cles_matches": [
+            "product owner",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-15",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Airbus Helicopters",
+        "titre": "Solution Architect PLM DDMS (3DExperience) (F/M)",
+        "localisation": "Marseille",
+        "lien": "https://fr.linkedin.com/jobs/view/solution-architect-plm-ddms-3dexperience-f-m-at-airbus-helicopters-4495151665",
+        "score": 16,
+        "mots_cles_matches": [
+            "solution architect",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -28153,9 +28459,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "17/11/2026",
-        "last_seen": "17/11/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -37607,8 +37913,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -38279,9 +38585,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -38663,9 +38969,9 @@
             "ingenieur"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-19",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -38679,9 +38985,9 @@
             "ingenieur"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -38807,9 +39113,9 @@
             "ingenieur"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-19",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40248,8 +40554,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40536,8 +40842,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40584,8 +40890,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40600,8 +40906,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-27",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40616,8 +40922,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40648,8 +40954,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-27",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40664,8 +40970,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40696,8 +41002,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-30",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40712,8 +41018,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-02",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40744,8 +41050,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -40887,9 +41193,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-30",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-07",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -41048,8 +41354,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -41080,8 +41386,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -41098,6 +41404,278 @@
         "posted_date": "2026-11-26",
         "first_seen": "02/12/2026",
         "last_seen": "02/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Airbus Aircraft",
+        "titre": "Experienced Industrial Project Manager (m/f)",
+        "localisation": "Toulouse et périphérie",
+        "lien": "https://fr.linkedin.com/jobs/view/experienced-industrial-project-manager-m-f-at-airbus-aircraft-4495148740",
+        "score": 15,
+        "mots_cles_matches": [
+            "project manager",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "AXA en France",
+        "titre": "Chef de Projets Pilotage et Services Digitaux (F/H) - stage",
+        "localisation": "Nanterre",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projets-pilotage-et-services-digitaux-f-h-stage-at-axa-en-france-4497996975",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Ingénieure commerciale / Ingénieur commercial aéronautique",
+        "localisation": "Issy-les-Moulineaux",
+        "lien": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieure-commerciale-ing%C3%A9nieur-commercial-a%C3%A9ronautique-at-capgemini-4499848035",
+        "score": 15,
+        "mots_cles_matches": [
+            "ingenieur commercial",
+            "ingenieur"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Sogeti",
+        "titre": "Account Manager",
+        "localisation": "Aix-en-Provence",
+        "lien": "https://fr.linkedin.com/jobs/view/account-manager-at-sogeti-4447552680",
+        "score": 15,
+        "mots_cles_matches": [
+            "account manager",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-24",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Sogeti",
+        "titre": "Account Manager",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/account-manager-at-sogeti-4480342900",
+        "score": 15,
+        "mots_cles_matches": [
+            "account manager",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Chef de projet IT - Stage",
+        "localisation": "Nantes",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projet-it-stage-at-capgemini-4501987130",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Chef de Projet Infrastructure IT",
+        "localisation": "Île-de-France",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projet-infrastructure-it-at-capgemini-4500673606",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Sopra Steria",
+        "titre": "Ingénieur commercial - Services Financiers - Lyon",
+        "localisation": "Limonest",
+        "lien": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-commercial-services-financiers-lyon-at-sopra-steria-4501052648",
+        "score": 15,
+        "mots_cles_matches": [
+            "ingenieur commercial",
+            "ingenieur"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Sopra Steria",
+        "titre": "Chef de projet - Défense & Sécurité - Tours",
+        "localisation": "Tours",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projet-d%C3%A9fense-s%C3%A9curit%C3%A9-tours-at-sopra-steria-4501954203",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Sopra Steria",
+        "titre": "Chef de projet IT - Services Financiers - Angers",
+        "localisation": "Angers",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projet-it-services-financiers-angers-at-sopra-steria-4499247128",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-07",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "EDF",
+        "titre": "Alternance - Assistant Chef de Projet F/H F/H",
+        "localisation": "La Frette-sur-Seine",
+        "lien": "https://fr.linkedin.com/jobs/view/alternance-assistant-chef-de-projet-f-h-f-h-at-edf-4493266265",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "si"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-21",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "EDF",
+        "titre": "VALSERVE - Ingénieur Commercial Nucléaire Projets neufs F/H",
+        "localisation": "Lyon",
+        "lien": "https://fr.linkedin.com/jobs/view/valserve-ing%C3%A9nieur-commercial-nucl%C3%A9aire-projets-neufs-f-h-at-edf-4498855852",
+        "score": 15,
+        "mots_cles_matches": [
+            "ingenieur commercial",
+            "ingenieur"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-05",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Groupe SNCF",
+        "titre": "Assistant ou assistante au chef de projet AFNT (Aménagement ferroviaire au nord de Toulouse)",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/assistant-ou-assistante-au-chef-de-projet-afnt-am%C3%A9nagement-ferroviaire-au-nord-de-toulouse-at-groupe-sncf-4498349959",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "si"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "NAVAL GROUP",
+        "titre": "CDI - Chef de projet IT - SLI - H/F",
+        "localisation": "Lorient",
+        "lien": "https://fr.linkedin.com/jobs/view/cdi-chef-de-projet-it-sli-h-f-at-naval-group-4498796334",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "NAVAL GROUP",
+        "titre": "CDI - Chef de projet SI - Manufacturing 4.0 - H/F",
+        "localisation": "Toulon",
+        "lien": "https://fr.linkedin.com/jobs/view/cdi-chef-de-projet-si-manufacturing-4-0-h-f-at-naval-group-4495423197",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "si"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Siemens",
+        "titre": "Chef de projet IT Intégration Logicielle Mobilité F/H",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projet-it-int%C3%A9gration-logicielle-mobilit%C3%A9-f-h-at-siemens-4499017589",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Siemens",
+        "titre": "Chef de projet IT Intégration Logicielle Mobilité F/H",
+        "localisation": "Châtillon",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projet-it-int%C3%A9gration-logicielle-mobilit%C3%A9-f-h-at-siemens-4499012930",
+        "score": 15,
+        "mots_cles_matches": [
+            "chef de projet",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -41928,9 +42506,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-19",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -42873,8 +43451,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -42921,8 +43499,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -43540,9 +44118,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-05-11",
-        "first_seen": "30/05/2026",
-        "last_seen": "30/05/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -45430,9 +46008,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-10-06",
-        "first_seen": "05/11/2026",
-        "last_seen": "05/11/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -45866,8 +46444,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-27",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -47472,9 +48050,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "15/11/2026",
-        "last_seen": "15/11/2026",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -47577,9 +48155,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-05",
-        "first_seen": "10/11/2026",
-        "last_seen": "10/11/2026",
+        "posted_date": "2026-11-28",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -47727,9 +48305,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-09",
-        "first_seen": "14/11/2026",
-        "last_seen": "14/11/2026",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -47743,8 +48321,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-30",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -47878,8 +48456,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48125,7 +48703,7 @@
     {
         "entreprise": "CGI",
         "titre": "Product Owner F/H",
-        "localisation": "Greater Toulouse Metropolitan Area",
+        "localisation": "Toulouse et périphérie",
         "lien": "https://fr.linkedin.com/jobs/view/product-owner-f-h-at-cgi-4471123273",
         "score": 13,
         "mots_cles_matches": [
@@ -48133,8 +48711,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48198,7 +48776,7 @@
         "is_priority": true
     },
     {
-        "entreprise": "DOCAPOSTE",
+        "entreprise": "Docaposte",
         "titre": "Product Owner santé F/H",
         "localisation": "Gironde",
         "lien": "https://fr.linkedin.com/jobs/view/product-owner-sant%C3%A9-f-h-at-docaposte-4485512217",
@@ -48208,8 +48786,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48327,9 +48905,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "16/11/2026",
-        "last_seen": "16/11/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48343,8 +48921,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48358,8 +48936,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48373,8 +48951,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48387,9 +48965,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48432,9 +49010,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48447,9 +49025,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-12",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48507,9 +49085,9 @@
             "product owner"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-13",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-05",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -48553,8 +49131,68 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Capgemini Engineering",
+        "titre": "PMO Industriel",
+        "localisation": "Équeurdreville-Hainneville",
+        "lien": "https://fr.linkedin.com/jobs/view/pmo-industriel-at-capgemini-engineering-4497672757",
+        "score": 13,
+        "mots_cles_matches": [
+            "pmo"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Akkey",
+        "titre": "PMO H/F",
+        "localisation": "Nantes et périphérie",
+        "lien": "https://fr.linkedin.com/jobs/view/pmo-h-f-at-akkey-4495176001",
+        "score": 13,
+        "mots_cles_matches": [
+            "pmo"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Sopra Steria",
+        "titre": "Product Owner / Service Owner IA - Aéroline - Île-de-France",
+        "localisation": "Courbevoie",
+        "lien": "https://fr.linkedin.com/jobs/view/product-owner-service-owner-ia-a%C3%A9roline-%C3%AEle-de-france-at-sopra-steria-4498814805",
+        "score": 13,
+        "mots_cles_matches": [
+            "product owner"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "EDF",
+        "titre": "PMO arrêts de tranches nucléaire F/H",
+        "localisation": "La Courneuve",
+        "lien": "https://fr.linkedin.com/jobs/view/pmo-arr%C3%AAts-de-tranches-nucl%C3%A9aire-f-h-at-edf-4499254043",
+        "score": 13,
+        "mots_cles_matches": [
+            "pmo"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-07",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -50140,9 +50778,9 @@
             "chef de projet"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-07-15",
-        "first_seen": "14/08/2026",
-        "last_seen": "14/08/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -50155,9 +50793,9 @@
             "chef de projet"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -52300,9 +52938,9 @@
             "chef de projet"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "16/11/2026",
-        "last_seen": "16/11/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -54176,9 +54814,9 @@
             "chef de projet"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-10-08",
-        "first_seen": "06/11/2026",
-        "last_seen": "06/11/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -55784,8 +56422,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -58924,9 +59562,9 @@
             "chef de projet"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-16",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -59243,8 +59881,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-27",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -59461,7 +60099,7 @@
     },
     {
         "entreprise": "NAVAL GROUP",
-        "titre": "CDI - Concepteur logiciel Scrum master Programme Sous-Marin - H/F",
+        "titre": "CDI - Concepteur logiciel / Scrum Master Programme Sous-Marin - H/F",
         "localisation": "Ollioules",
         "lien": "https://fr.linkedin.com/jobs/view/cdi-concepteur-logiciel-scrum-master-programme-sous-marin-h-f-at-naval-group-4473167315",
         "score": 12,
@@ -59469,9 +60107,9 @@
             "scrum master"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-14",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-05",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60400,9 +61038,9 @@
             "scrum master"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60461,8 +61099,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60483,16 +61121,16 @@
     {
         "entreprise": "NAVAL GROUP",
         "titre": "CDI - Chef de projet / WPM Torpille F21 (H/F)",
-        "localisation": "St.-Tropez",
+        "localisation": "Saint-Tropez",
         "lien": "https://fr.linkedin.com/jobs/view/cdi-chef-de-projet-wpm-torpille-f21-h-f-at-naval-group-4488535817",
         "score": 12,
         "mots_cles_matches": [
             "chef de projet"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-12",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60505,9 +61143,9 @@
             "chef de projet"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-14",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-05",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60535,9 +61173,9 @@
             "scrum master"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-12",
-        "first_seen": "15/11/2026",
-        "last_seen": "15/11/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60581,8 +61219,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60596,8 +61234,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-02",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60611,8 +61249,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60626,8 +61264,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60656,8 +61294,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60671,8 +61309,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60686,8 +61324,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-30",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -60992,6 +61630,81 @@
         "is_priority": true
     },
     {
+        "entreprise": "BNP Paribas",
+        "titre": "Chef de projet - H/F",
+        "localisation": "Pantin",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projet-h-f-at-bnp-paribas-4500247629",
+        "score": 12,
+        "mots_cles_matches": [
+            "chef de projet"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Crédit Agricole Group Infrastructure Platform",
+        "titre": "Chef de Projet infrastructure Expert H/F",
+        "localisation": "Guyancourt",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projet-infrastructure-expert-h-f-at-cr%C3%A9dit-agricole-group-infrastructure-platform-4501383515",
+        "score": 12,
+        "mots_cles_matches": [
+            "chef de projet"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Accenture France",
+        "titre": "Scrum Master Expérimenté – F/H",
+        "localisation": "Saint-Herblain",
+        "lien": "https://fr.linkedin.com/jobs/view/scrum-master-exp%C3%A9riment%C3%A9-%E2%80%93-f-h-at-accenture-france-4498607517",
+        "score": 12,
+        "mots_cles_matches": [
+            "scrum master"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-07",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "EDF",
+        "titre": "Attaché Commercial/Attachée Commerciale Grands Comptes F/H",
+        "localisation": "Puteaux",
+        "lien": "https://fr.linkedin.com/jobs/view/attach%C3%A9-commercial-attach%C3%A9e-commerciale-grands-comptes-f-h-at-edf-4497637174",
+        "score": 12,
+        "mots_cles_matches": [
+            "grands comptes"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "EDF",
+        "titre": "Chef de projet conception réalisation F/H",
+        "localisation": "Vaulx-en-Velin",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-de-projet-conception-r%C3%A9alisation-f-h-at-edf-4500231168",
+        "score": 12,
+        "mots_cles_matches": [
+            "chef de projet"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
         "entreprise": "CMA CGM",
         "titre": "Alternance - Responsable opérationnel partenariats IA",
         "localisation": "Marseille",
@@ -61151,9 +61864,24 @@
             "partenariats"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": true
+    },
+    {
+        "entreprise": "Crédit Agricole Assurances",
+        "titre": "Responsable Partenariats",
+        "localisation": "Ville de Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/responsable-partenariats-at-cr%C3%A9dit-agricole-assurances-4496100613",
+        "score": 10,
+        "mots_cles_matches": [
+            "partenariats"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": true
     },
     {
@@ -62761,8 +63489,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -62901,9 +63629,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-21",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-12",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -63391,8 +64119,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -63425,8 +64153,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -63462,6 +64190,24 @@
         "posted_date": "2026-12-02",
         "first_seen": "02/12/2026",
         "last_seen": "02/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Accenture France",
+        "titre": "Consultant à Senior Manager Strategy et Consulting Banking & Capital Markets",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-%C3%A0-senior-manager-strategy-et-consulting-banking-capital-markets-at-accenture-france-4497394441",
+        "score": 14,
+        "mots_cles_matches": [
+            "consultant",
+            "strategy",
+            "it",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -64591,9 +65337,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -64701,7 +65447,7 @@
         "is_priority": false
     },
     {
-        "entreprise": "DOCAPOSTE",
+        "entreprise": "Docaposte",
         "titre": "Channel Sales Manager / Commercial ventes indirectes F/H",
         "localisation": "Courbevoie",
         "lien": "https://fr.linkedin.com/jobs/view/channel-sales-manager-commercial-ventes-indirectes-f-h-at-docaposte-4490478150",
@@ -64712,9 +65458,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -67146,6 +67892,40 @@
         "is_priority": false
     },
     {
+        "entreprise": "Siemens Healthineers",
+        "titre": "Ingénieur(e) commercial Chargé de comptes - Est (h/f/nb)",
+        "localisation": "Strasbourg",
+        "lien": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-commercial-charg%C3%A9-de-comptes-est-h-f-nb-at-siemens-healthineers-4499137847",
+        "score": 12,
+        "mots_cles_matches": [
+            "charge de comptes",
+            "ingenieur",
+            "charge"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Siemens Healthineers",
+        "titre": "Ingénieur(e) commercial Chargé de comptes - Est (h/f/nb)",
+        "localisation": "Nancy",
+        "lien": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-commercial-charg%C3%A9-de-comptes-est-h-f-nb-at-siemens-healthineers-4499137848",
+        "score": 12,
+        "mots_cles_matches": [
+            "charge de comptes",
+            "ingenieur",
+            "charge"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
         "entreprise": "Disneyland Paris",
         "titre": "Alternance – Assistant(e) Analyste Stratégie Commerciale (F/H/NB)",
         "localisation": "Montévrain",
@@ -67394,8 +68174,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-30",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -67418,7 +68198,7 @@
     {
         "entreprise": "CGI",
         "titre": "Architecte technique Salesforce F/H",
-        "localisation": "Greater Toulouse Metropolitan Area",
+        "localisation": "Toulouse et périphérie",
         "lien": "https://fr.linkedin.com/jobs/view/architecte-technique-salesforce-f-h-at-cgi-4408561001",
         "score": 11,
         "mots_cles_matches": [
@@ -67428,8 +68208,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-29",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -69035,9 +69815,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-19",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -69136,8 +69916,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -69170,6 +69950,54 @@
         "posted_date": "2026-11-28",
         "first_seen": "02/12/2026",
         "last_seen": "02/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "AXA en France",
+        "titre": "Animateur Déploiement SALESFORCE STARLIGHT - F/H",
+        "localisation": "Balma",
+        "lien": "https://fr.linkedin.com/jobs/view/animateur-d%C3%A9ploiement-salesforce-starlight-f-h-at-axa-en-france-4497908115",
+        "score": 11,
+        "mots_cles_matches": [
+            "sales",
+            "deploiement"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "AXA en France",
+        "titre": "Animateur Déploiement SALESFORCE STARLIGHT - F/H",
+        "localisation": "Pessac",
+        "lien": "https://fr.linkedin.com/jobs/view/animateur-d%C3%A9ploiement-salesforce-starlight-f-h-at-axa-en-france-4496821632",
+        "score": 11,
+        "mots_cles_matches": [
+            "sales",
+            "deploiement"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "AXA en France",
+        "titre": "Animateur déploiement Salesforce Starlight F/H - CDD - DIJON",
+        "localisation": "Dijon",
+        "lien": "https://fr.linkedin.com/jobs/view/animateur-d%C3%A9ploiement-salesforce-starlight-f-h-cdd-dijon-at-axa-en-france-4497972290",
+        "score": 11,
+        "mots_cles_matches": [
+            "sales",
+            "deploiement"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -71477,9 +72305,9 @@
             "tech"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-22",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -72057,7 +72885,7 @@
     {
         "entreprise": "CGI",
         "titre": "Consultant(e) Solutions CRM F/H",
-        "localisation": "Greater Tours Area",
+        "localisation": "Tours et périphérie",
         "lien": "https://fr.linkedin.com/jobs/view/consultant-e-solutions-crm-f-h-at-cgi-4449810864",
         "score": 10,
         "mots_cles_matches": [
@@ -72066,8 +72894,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -72687,8 +73515,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-29",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73035,8 +73863,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73051,9 +73879,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-13",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73118,9 +73946,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-14",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-06",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73205,8 +74033,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73256,8 +74084,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73356,9 +74184,9 @@
             "tech"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73389,9 +74217,9 @@
             "tech"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-19",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73455,9 +74283,9 @@
             "tech"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73472,9 +74300,9 @@
             "cyber"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -73490,8 +74318,58 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Accenture France",
+        "titre": "Manager en Strategy Consulting / Management Consulting spécialisé en Transformation des Processus (F/H)",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/manager-en-strategy-consulting-management-consulting-sp%C3%A9cialis%C3%A9-en-transformation-des-processus-f-h-at-accenture-france-4497700021",
+        "score": 10,
+        "mots_cles_matches": [
+            "strategy",
+            "manager",
+            "management"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Keyrus",
+        "titre": "Consultant Junior Digital Finance & Performance Management H/F/NB",
+        "localisation": "Levallois-Perret",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-junior-digital-finance-performance-management-h-f-nb-at-keyrus-4498411323",
+        "score": 10,
+        "mots_cles_matches": [
+            "consultant",
+            "it",
+            "management"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-07",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "EY",
+        "titre": "Consultant Customer Transformation & Agentic CRM - secteur Energie & Industrie F/H",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-customer-transformation-agentic-crm-secteur-energie-industrie-f-h-at-ey-4494870664",
+        "score": 10,
+        "mots_cles_matches": [
+            "crm",
+            "consultant"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-01",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -78932,9 +79810,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-12",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -79117,8 +79995,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -79397,9 +80275,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-12",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -79677,9 +80555,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-17",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -79710,9 +80588,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -79777,9 +80655,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-27",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -79828,8 +80706,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-19",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -79844,9 +80722,92 @@
             "tech"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Airbus",
+        "titre": "Technicien Validation Système et Cybersécurité (F/H)",
+        "localisation": "Pierrelatte",
+        "lien": "https://fr.linkedin.com/jobs/view/technicien-validation-syst%C3%A8me-et-cybers%C3%A9curit%C3%A9-f-h-at-airbus-4494217884",
+        "score": 9,
+        "mots_cles_matches": [
+            "it",
+            "tech",
+            "cyber"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-28",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Airbus Aircraft",
+        "titre": "IT Operation Manager - fleet & knowledge Management (f/m)",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/it-operation-manager-fleet-knowledge-management-f-m-at-airbus-aircraft-4498889229",
+        "score": 9,
+        "mots_cles_matches": [
+            "it",
+            "manager",
+            "management"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-05",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Airbus Defence and Space",
+        "titre": "Operation Telecommunication Satellite Engineer (f/m)",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/operation-telecommunication-satellite-engineer-f-m-at-airbus-defence-and-space-4498382479",
+        "score": 9,
+        "mots_cles_matches": [
+            "telecom",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Airbus Defence and Space",
+        "titre": "Chief Engineer / Architecte Satellites Télécommunication Militaires (M/F)",
+        "localisation": "Élancourt",
+        "lien": "https://fr.linkedin.com/jobs/view/chief-engineer-architecte-satellites-t%C3%A9l%C3%A9communication-militaires-m-f-at-airbus-defence-and-space-4495162167",
+        "score": 9,
+        "mots_cles_matches": [
+            "telecom",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "EDF",
+        "titre": "Alternance - BTS MOS -Techncienne ou Techncien Protection de site",
+        "localisation": "Gravelines",
+        "lien": "https://fr.linkedin.com/jobs/view/alternance-bts-mos-techncienne-ou-techncien-protection-de-site-at-edf-4501946661",
+        "score": 9,
+        "mots_cles_matches": [
+            "si",
+            "it",
+            "tech"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -88533,8 +89494,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -88924,8 +89885,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -89170,9 +90131,9 @@
             "ingenieur"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-19",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -89318,8 +90279,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -89616,8 +90577,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -89794,8 +90755,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-16",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -89810,9 +90771,9 @@
             "ingenieur"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -89828,8 +90789,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-21",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -89844,9 +90805,9 @@
             "ingenieur"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -89861,8 +90822,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -89880,6 +90841,23 @@
         "posted_date": "2026-11-29",
         "first_seen": "02/12/2026",
         "last_seen": "02/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "EDF",
+        "titre": "Alternance - Ingénieur Analyse de Données d'In-situ Monitoring en Fabrication Additive F/H",
+        "localisation": "Romans-sur-Isère",
+        "lien": "https://fr.linkedin.com/jobs/view/alternance-ing%C3%A9nieur-analyse-de-donn%C3%A9es-d-in-situ-monitoring-en-fabrication-additive-f-h-at-edf-4497897987",
+        "score": 8,
+        "mots_cles_matches": [
+            "si",
+            "it",
+            "ingenieur"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -90083,9 +91061,9 @@
             "si"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-16",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-07",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -90387,9 +91365,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -96305,8 +97283,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -97769,9 +98747,9 @@
             "management"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -98060,8 +99038,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -98654,9 +99632,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-13",
-        "first_seen": "17/11/2026",
-        "last_seen": "17/11/2026",
+        "posted_date": "2026-11-24",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -98678,7 +99656,7 @@
     {
         "entreprise": "Accenture",
         "titre": "Consultant to Director IT M&A",
-        "localisation": "Paris",
+        "localisation": "Ville de Paris",
         "lien": "https://fr.linkedin.com/jobs/view/consultant-to-director-it-m-a-at-accenture-4488535419",
         "score": 7,
         "mots_cles_matches": [
@@ -98687,8 +99665,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-16",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -98718,9 +99696,9 @@
             "tech"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-16",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -98927,9 +99905,9 @@
             "tech"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-03",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -98978,6 +99956,134 @@
         "posted_date": "2026-11-27",
         "first_seen": "02/12/2026",
         "last_seen": "02/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini Invent",
+        "titre": "Consultante/Consultant Digital Engineering - Alternance",
+        "localisation": "Issy-les-Moulineaux",
+        "lien": "https://fr.linkedin.com/jobs/view/consultante-consultant-digital-engineering-alternance-at-capgemini-invent-4498571771",
+        "score": 7,
+        "mots_cles_matches": [
+            "consultant",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini Invent",
+        "titre": "Consultante/Consultant Digital Engineering - Alternance",
+        "localisation": "Blagnac",
+        "lien": "https://fr.linkedin.com/jobs/view/consultante-consultant-digital-engineering-alternance-at-capgemini-invent-4498584044",
+        "score": 7,
+        "mots_cles_matches": [
+            "consultant",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini Invent",
+        "titre": "Consultante/Consultant Digital Engineering - Stage",
+        "localisation": "Blagnac",
+        "lien": "https://fr.linkedin.com/jobs/view/consultante-consultant-digital-engineering-stage-at-capgemini-invent-4498577236",
+        "score": 7,
+        "mots_cles_matches": [
+            "consultant",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini Invent",
+        "titre": "Consultante/Consultant Digital Engineering - CDI",
+        "localisation": "Blagnac",
+        "lien": "https://fr.linkedin.com/jobs/view/consultante-consultant-digital-engineering-cdi-at-capgemini-invent-4498569674",
+        "score": 7,
+        "mots_cles_matches": [
+            "consultant",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini Engineering",
+        "titre": "Consultante / Consultant en Automatisme et Supervision",
+        "localisation": "Illkirch-Graffenstaden",
+        "lien": "https://fr.linkedin.com/jobs/view/consultante-consultant-en-automatisme-et-supervision-at-capgemini-engineering-4498535022",
+        "score": 7,
+        "mots_cles_matches": [
+            "consultant",
+            "si"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "EY",
+        "titre": "Consultant ou consultante Junior en Conseil Défense & Sécurité F/H (Paris)",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-ou-consultante-junior-en-conseil-d%C3%A9fense-s%C3%A9curit%C3%A9-f-h-paris-at-ey-4501232540",
+        "score": 7,
+        "mots_cles_matches": [
+            "consultant",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "EY",
+        "titre": "Consultant junior - Tax Technology & Transformation - Services financiers - Paris - F/H",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-junior-tax-technology-transformation-services-financiers-paris-f-h-at-ey-4500198482",
+        "score": 7,
+        "mots_cles_matches": [
+            "consultant",
+            "tech"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Sopra Steria",
+        "titre": "Chef(fe) de projet technique - Infrastructure & Cloud - Aix-en-Provence",
+        "localisation": "Aix-en-Provence",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-fe-de-projet-technique-infrastructure-cloud-aix-en-provence-at-sopra-steria-4498814804",
+        "score": 7,
+        "mots_cles_matches": [
+            "cloud",
+            "tech"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -99384,9 +100490,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -101141,8 +102247,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -119784,9 +120890,9 @@
             "po "
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-21",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-12",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -122053,8 +123159,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-29",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -124766,9 +125872,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-21",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-13",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -125180,9 +126286,9 @@
             "cyber"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-19",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -125836,8 +126942,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -125971,7 +127077,7 @@
     {
         "entreprise": "SNCF Voyageurs",
         "titre": "Responsable Chantier Opérationnel (H/F) site de Paris Conflans, Paris 12",
-        "localisation": "Greater Paris Metropolitan Region",
+        "localisation": "Paris et périphérie",
         "lien": "https://fr.linkedin.com/jobs/view/responsable-chantier-op%C3%A9rationnel-h-f-site-de-paris-conflans-paris-12-at-sncf-voyageurs-4479781586",
         "score": 6,
         "mots_cles_matches": [
@@ -125979,9 +127085,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -126172,8 +127278,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -126347,9 +127453,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-14",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-06",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -126650,8 +127756,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-25",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -126745,9 +127851,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-11",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127032,9 +128138,9 @@
             "manager"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-10",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127383,8 +128489,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-29",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127463,8 +128569,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127542,8 +128648,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-27",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127558,8 +128664,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127574,8 +128680,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127589,9 +128695,9 @@
             "management"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-11",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127606,8 +128712,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127670,8 +128776,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -127686,8 +128792,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128020,8 +129126,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-18",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128036,8 +129142,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-24",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128052,8 +129158,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-23",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128068,8 +129174,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128084,8 +129190,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128100,8 +129206,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-20",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128116,8 +129222,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128132,8 +129238,8 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128147,9 +129253,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-12-01",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128163,9 +129269,9 @@
             "it"
         ],
         "source": "LinkedIn",
-        "posted_date": "2026-11-28",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
@@ -128180,8 +129286,406 @@
         ],
         "source": "LinkedIn",
         "posted_date": "2026-11-26",
-        "first_seen": "02/12/2026",
-        "last_seen": "02/12/2026",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Airbus",
+        "titre": "Testia SAS - Product Manager - Logiciel de post-traitement de données en Contrôle Non Destructif (H/F) - Toulouse",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/testia-sas-product-manager-logiciel-de-post-traitement-de-donn%C3%A9es-en-contr%C3%B4le-non-destructif-h-f-toulouse-at-airbus-4498891132",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-05",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Airbus Defence and Space",
+        "titre": "Technicien(ne) d'essais Radio Fréquence Satellites et Coordinateur d'Opérations (F/H)",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/technicien-ne-d-essais-radio-fr%C3%A9quence-satellites-et-coordinateur-d-op%C3%A9rations-f-h-at-airbus-defence-and-space-4495155339",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "tech"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Airbus Defence and Space",
+        "titre": "Technicien d'Essais Radiofréquence et Coordinateur d'Opérations Satellites ((F/H)",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/technicien-d-essais-radiofr%C3%A9quence-et-coordinateur-d-op%C3%A9rations-satellites-f-h-at-airbus-defence-and-space-4495143830",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "tech"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Airbus Aircraft",
+        "titre": "Cybersecurity Engineer (f/m)",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/cybersecurity-engineer-f-m-at-airbus-aircraft-4497971379",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "cyber"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Bouygues Bâtiment Ile-de-France",
+        "titre": "Responsable travaux  - Réhabilitation en site occupé F/H",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/responsable-travaux-r%C3%A9habilitation-en-site-occup%C3%A9-f-h-at-bouygues-b%C3%A2timent-ile-de-france-4495499772",
+        "score": 6,
+        "mots_cles_matches": [
+            "si",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-03",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Assistante / Assistant de projet IT - Stage",
+        "localisation": "Aix-en-Provence",
+        "lien": "https://fr.linkedin.com/jobs/view/assistante-assistant-de-projet-it-stage-at-capgemini-4495268612",
+        "score": 6,
+        "mots_cles_matches": [
+            "si",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-26",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Digital Transformation Manager",
+        "localisation": "Lille",
+        "lien": "https://fr.linkedin.com/jobs/view/digital-transformation-manager-at-capgemini-4493241184",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-21",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini Invent",
+        "titre": "Consultante/Consultant Entreprise Data & Analytics - CDI",
+        "localisation": "Issy-les-Moulineaux",
+        "lien": "https://fr.linkedin.com/jobs/view/consultante-consultant-entreprise-data-analytics-cdi-at-capgemini-invent-4492958908",
+        "score": 6,
+        "mots_cles_matches": [
+            "consultant",
+            "data"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-20",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini Invent",
+        "titre": "Consultante / Consultant Data & IA - Stage",
+        "localisation": "Issy-les-Moulineaux",
+        "lien": "https://fr.linkedin.com/jobs/view/consultante-consultant-data-ia-stage-at-capgemini-invent-4492957891",
+        "score": 6,
+        "mots_cles_matches": [
+            "consultant",
+            "data"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-20",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Digital Transformation Manager",
+        "localisation": "Mérignac",
+        "lien": "https://fr.linkedin.com/jobs/view/digital-transformation-manager-at-capgemini-4493225559",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-21",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini Engineering",
+        "titre": "Responsable Transition & Delivery",
+        "localisation": "Issy-les-Moulineaux",
+        "lien": "https://fr.linkedin.com/jobs/view/responsable-transition-delivery-at-capgemini-engineering-4497421410",
+        "score": 6,
+        "mots_cles_matches": [
+            "si",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Architecte Technique SAP",
+        "localisation": "Toulouse",
+        "lien": "https://fr.linkedin.com/jobs/view/architecte-technique-sap-at-capgemini-4492236521",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "tech"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-19",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Capgemini",
+        "titre": "Architecte Technique SAP",
+        "localisation": "Schiltigheim",
+        "lien": "https://fr.linkedin.com/jobs/view/architecte-technique-sap-at-capgemini-4492245052",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "tech"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-19",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Accenture France",
+        "titre": "STAGIAIRE ANALYSTE – CUSTOMER REINVENTION ADVISORY - CRM, CX & IA (F/H)",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/stagiaire-analyste-%E2%80%93-customer-reinvention-advisory-crm-cx-ia-f-h-at-accenture-france-4496869502",
+        "score": 6,
+        "mots_cles_matches": [
+            "crm"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Accenture France",
+        "titre": "Analyste en Stratégie Data & IA",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/analyste-en-strat%C3%A9gie-data-ia-at-accenture-france-4500942830",
+        "score": 6,
+        "mots_cles_matches": [
+            "strategie",
+            "data"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Deloitte",
+        "titre": "Junior – Analyste Cybersécurité & Gestion des Risques F/H",
+        "localisation": "La Défense",
+        "lien": "https://fr.linkedin.com/jobs/view/junior-%E2%80%93-analyste-cybers%C3%A9curit%C3%A9-gestion-des-risques-f-h-at-deloitte-4497585333",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "cyber"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-04",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Deloitte",
+        "titre": "Senior Consultant – Risk, Compliance & Data Privacy F/H",
+        "localisation": "La Défense",
+        "lien": "https://fr.linkedin.com/jobs/view/senior-consultant-%E2%80%93-risk-compliance-data-privacy-f-h-at-deloitte-4496691883",
+        "score": 6,
+        "mots_cles_matches": [
+            "consultant",
+            "data"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "KPMG France",
+        "titre": "Consultant Expérimenté – Conseil CDO Data & IA F/H",
+        "localisation": "Courbevoie",
+        "lien": "https://fr.linkedin.com/jobs/view/consultant-exp%C3%A9riment%C3%A9-%E2%80%93-conseil-cdo-data-ia-f-h-at-kpmg-france-4500249996",
+        "score": 6,
+        "mots_cles_matches": [
+            "consultant",
+            "data"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "CGI Business Consulting",
+        "titre": "Stage: Consultant(e) Data Gouvernance et adoption F/H",
+        "localisation": "Aix-en-Provence",
+        "lien": "https://fr.linkedin.com/jobs/view/stage-consultant-e-data-gouvernance-et-adoption-f-h-at-cgi-business-consulting-4501980946",
+        "score": 6,
+        "mots_cles_matches": [
+            "consultant",
+            "data"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-14",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "CGI",
+        "titre": "Architecte Solutions-SI Bancaire F/H",
+        "localisation": "Toulouse et périphérie",
+        "lien": "https://fr.linkedin.com/jobs/view/architecte-solutions-si-bancaire-f-h-at-cgi-4500859370",
+        "score": 6,
+        "mots_cles_matches": [
+            "si",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-10",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "CGI",
+        "titre": "Lead Technique IA – Architecture & Delivery F/H",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/lead-technique-ia-%E2%80%93-architecture-delivery-f-h-at-cgi-4497671877",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "tech"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-02",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "EDF",
+        "titre": "Chef / Cheffe de Service Activités Sites Externes F/H",
+        "localisation": "Occitanie",
+        "lien": "https://fr.linkedin.com/jobs/view/chef-cheffe-de-service-activit%C3%A9s-sites-externes-f-h-at-edf-4500421896",
+        "score": 6,
+        "mots_cles_matches": [
+            "si",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-09",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "EDF",
+        "titre": "Référent opérationnel site industriel - Mantes La Ville F/H",
+        "localisation": "Mantes-la-Ville",
+        "lien": "https://fr.linkedin.com/jobs/view/r%C3%A9f%C3%A9rent-op%C3%A9rationnel-site-industriel-mantes-la-ville-f-h-at-edf-4501579790",
+        "score": 6,
+        "mots_cles_matches": [
+            "si",
+            "it"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-12",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "Groupe SNCF",
+        "titre": "Surveillant ou Surveillante Travaux Télécom - Paris",
+        "localisation": "Paris",
+        "lien": "https://fr.linkedin.com/jobs/view/surveillant-ou-surveillante-travaux-t%C3%A9l%C3%A9com-paris-at-groupe-sncf-4490194418",
+        "score": 6,
+        "mots_cles_matches": [
+            "telecom"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-11-18",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
+        "is_priority": false
+    },
+    {
+        "entreprise": "CMA CGM",
+        "titre": "IT Product Manager - Shipping Documentation",
+        "localisation": "Marseille",
+        "lien": "https://fr.linkedin.com/jobs/view/it-product-manager-shipping-documentation-at-cma-cgm-4498685690",
+        "score": 6,
+        "mots_cles_matches": [
+            "it",
+            "manager"
+        ],
+        "source": "LinkedIn",
+        "posted_date": "2026-12-08",
+        "first_seen": "15/12/2026",
+        "last_seen": "15/12/2026",
         "is_priority": false
     },
     {
