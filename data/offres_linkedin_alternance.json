@@ -1,25 +1,5 @@
 [
   {
-    "entreprise": "Air Liquide",
-    "titre": "Alternance - Siège Social - Group Category Specialist H/F",
-    "localisation": "Paris",
-    "lien": "https://fr.linkedin.com/jobs/view/alternance-si%C3%A8ge-social-group-category-specialist-h-f-at-air-liquide-4495523413",
-    "source": "LinkedIn",
-    "requete": "alternance ingenieur affaires",
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
-  },
-  {
-    "entreprise": "Air Liquide",
-    "titre": "Alternance - Achats IT H/F",
-    "localisation": "Courbevoie",
-    "lien": "https://fr.linkedin.com/jobs/view/alternance-achats-it-h-f-at-air-liquide-4502257751",
-    "source": "LinkedIn",
-    "requete": "alternance ingenieur affaires",
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
-  },
-  {
     "entreprise": "Alstom",
     "titre": "Apprenti Ingénieur Amélioration Continue (F/H)",
     "localisation": "Belfort",
@@ -150,16 +130,6 @@
     "last_seen": "2026-12-16"
   },
   {
-    "entreprise": "Louis Vuitton",
-    "titre": "Alternance – Assistant.e Retail Learning Design (F/H) – Jan 2027",
-    "localisation": "Paris",
-    "lien": "https://fr.linkedin.com/jobs/view/alternance-%E2%80%93-assistant-e-retail-learning-design-f-h-%E2%80%93-jan-2027-at-louis-vuitton-4494633187",
-    "source": "LinkedIn",
-    "requete": "alternance ingenieur affaires",
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
-  },
-  {
     "entreprise": "PUBLICIS LUXE",
     "titre": "Alternance – Assistant Opérations - H / F / NB",
     "localisation": "Paris",
@@ -230,6 +200,16 @@
     "last_seen": "2026-12-16"
   },
   {
+    "entreprise": "Air Liquide",
+    "titre": "Alternance - Siège Social - Group Category Specialist H/F",
+    "localisation": "Paris",
+    "lien": "https://fr.linkedin.com/jobs/view/alternance-si%C3%A8ge-social-group-category-specialist-h-f-at-air-liquide-4495523413",
+    "source": "LinkedIn",
+    "requete": "alternance ingenieur commercial",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
     "entreprise": "Crédit Agricole d'Aquitaine",
     "titre": "Alternance - Conseiller Commercial H/F",
     "localisation": "Castres-Gironde",
@@ -270,6 +250,16 @@
     "last_seen": "2026-12-16"
   },
   {
+    "entreprise": "Crédit Agricole Centre-est",
+    "titre": "🏉Match ton Job🏉- Conseiller Clientèle Particulier Alternance - H/F",
+    "localisation": "Tournon",
+    "lien": "https://fr.linkedin.com/jobs/view/%F0%9F%8F%89match-ton-job%F0%9F%8F%89-conseiller-client%C3%A8le-particulier-alternance-h-f-at-cr%C3%A9dit-agricole-centre-est-4502170215",
+    "source": "LinkedIn",
+    "requete": "alternance business developer",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
     "entreprise": "Societe Generale",
     "titre": "Alternance Banquier Patrimonial",
     "localisation": "Belfort",
@@ -286,6 +276,16 @@
     "lien": "https://fr.linkedin.com/jobs/view/alternance-conseiller-client%C3%A8le-des-particuliers-h-f-at-cr%C3%A9dit-agricole-d-ille-et-vilaine-4481545977",
     "source": "LinkedIn",
     "requete": "alternance business development",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "entreprise": "BNP Paribas",
+    "titre": "Alternant(e) Campus Manager H/F",
+    "localisation": "Boulogne-Billancourt",
+    "lien": "https://fr.linkedin.com/jobs/view/alternant-e-campus-manager-h-f-at-bnp-paribas-4498421745",
+    "source": "LinkedIn",
+    "requete": "alternance business manager",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16"
   },
@@ -340,22 +340,22 @@
     "last_seen": "2026-12-16"
   },
   {
-    "entreprise": "BNP Paribas",
-    "titre": "Alternant(e) Campus Manager H/F",
-    "localisation": "Boulogne-Billancourt",
-    "lien": "https://fr.linkedin.com/jobs/view/alternant-e-campus-manager-h-f-at-bnp-paribas-4498421745",
-    "source": "LinkedIn",
-    "requete": "alternance bid manager",
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16"
-  },
-  {
     "entreprise": "BNP Paribas Real Estate",
     "titre": "Alternant(e) Campus Manager H/F",
     "localisation": "Boulogne-Billancourt",
     "lien": "https://fr.linkedin.com/jobs/view/alternant-e-campus-manager-h-f-at-bnp-paribas-real-estate-4496454466",
     "source": "LinkedIn",
     "requete": "alternance bid manager",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16"
+  },
+  {
+    "entreprise": "Air Liquide",
+    "titre": "Alternance - Achats IT H/F",
+    "localisation": "Courbevoie",
+    "lien": "https://fr.linkedin.com/jobs/view/alternance-achats-it-h-f-at-air-liquide-4502257751",
+    "source": "LinkedIn",
+    "requete": "alternance ingenieur affaires IT",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16"
   },
